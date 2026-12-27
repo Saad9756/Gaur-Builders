@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <script>(function () { var t; try { t = localStorage.getItem("theme") } catch (e) { } document.documentElement.setAttribute("data-bs-theme", t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) })()</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gaur Builders | Construction in Phagwara</title>
+    <meta name="description"
+        content="Gaur Builders, Phagwara: architecture, planning, interior design and construction since 2019.">
+    <link rel="icon" href="logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --blue: #14532d
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px
+        }
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            font-size: 1.08rem
+        }
+
+        h1,
+        h2,
+        h3,
+        .navbar-brand {
+            font-family: Archivo, sans-serif;
+            font-weight: 800
+        }
+
+        .navbar {
+            background: #fff;
+            border-bottom: 4px double var(--blue)
+        }
+
+        .navbar-brand,
+        h2 {
+            color: var(--blue)
+        }
+
+        .hero,
+        footer {
+            background: var(--blue);
+            color: #fff
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 8vw, 5.5rem)
+        }
+
+        .photo {
+            width: 100%;
+            max-width: 420px;
+            border: 8px solid #fff;
+            border-radius: 12px
+        }
+
+        section {
+            padding: 72px 0
+        }
+
+        .alt {
+            background: #f3f8f4
+        }
+
+        .box {
+            background: #fff;
+            border: 1px solid #d7e5da;
+            border-top: 5px solid var(--blue);
+            border-radius: 8px;
+            padding: 24px
+        }
+
+        .btn-blue {
+            background: var(--blue);
+            color: #fff
+        }
+
+        .btn-blue:hover {
+            background: #0c3a1f;
+            color: #fff
+        }
+
+        .shot {
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+            border-radius: 8px
+        }
+
+        .card {
+            border: 1px solid #d7e5da;
+            border-radius: 12px
+        }
+
+        .lift {
+            transition: transform .2s, box-shadow .2s
+        }
+
+        .lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px #14532d26
+        }
+
+        .ico {
+            font-size: 2.6rem;
+            color: var(--blue)
+        }
+
+        .wa {
+            position: fixed;
+            right: 18px;
+            bottom: calc(18px + env(safe-area-inset-bottom));
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #1faf54;
+            color: #fff;
+            font-size: 1.8rem;
+            display: grid;
+            place-items: center;
+            z-index: 1040;
+            box-shadow: 0 6px 18px #0004
+        }
+
+        .wa:hover {
+            color: #fff
+        }
+
+        p,
+        a {
+            overflow-wrap: anywhere
+        }
+
+        footer {
+            padding-bottom: 90px !important
+        }
+
+        @media(max-width:575px) {
+            section {
+                padding: 48px 0
+            }
+
+            .hero .btn {
+                width: 100%
+            }
+
+            .shot {
+                aspect-ratio: 4/3
+            }
+
+            .navbar-brand {
+                font-size: 1.05rem
+            }
+        }
+
+        header.hero {
+            padding: clamp(48px, 8vw, 96px) 0;
+            color: #fff;
+            background: linear-gradient(105deg, rgba(10, 25, 45, .94), rgba(10, 25, 45, .72)), url("p16.jpg") center/cover
+        }
+
+        .pill {
+            display: inline-block;
+            border: 1px solid #f4b740;
+            color: #ffd27a;
+            border-radius: 50px;
+            padding: 6px 16px
+        }
+
+        .btn-gold {
+            background: #f4b740;
+            color: #10233f;
+            font-weight: 600
+        }
+
+        .btn-gold:hover {
+            background: #ffcb62;
+            color: #10233f
+        }
+
+        .hero .photo {
+            border: 4px solid #f4b740;
+            border-radius: 200px 200px 16px 16px;
+            max-width: 380px;
+            box-shadow: 0 24px 60px #0008
+        }
+
+        .name {
+            font: 800 1.4rem Archivo, sans-serif;
+            margin: 14px 0 0
+        }
+
+        .name small {
+            display: block;
+            font: 400 1rem 'Source Sans 3', sans-serif;
+            color: #ffd27a
+        }
+
+        .chip {
+            border: 1px solid #ffffff40;
+            background: #ffffff14;
+            border-radius: 12px;
+            padding: 12px 4px;
+            text-align: center
+        }
+
+        .chip i {
+            display: block;
+            font-size: 1.6rem;
+            color: #f4b740
+        }
+
+        header.hero {
+            color: #1d2b22;
+            background: linear-gradient(135deg, #ffffff 0%, #f3f8f4 55%, #dcefe1 100%)
+        }
+
+        .pill {
+            border-color: #14532d;
+            color: #14532d;
+            background: #fff
+        }
+
+        .hero h1 {
+            color: #14532d
+        }
+
+        .btn-gold {
+            background: #14532d;
+            color: #fff
+        }
+
+        .btn-gold:hover {
+            background: #0c3a1f;
+            color: #fff
+        }
+
+        .hero .photo {
+            border-color: #14532d;
+            box-shadow: 0 24px 50px #14532d33
+        }
+
+        .name {
+            color: #14532d
+        }
+
+        .name small {
+            color: #4b6354
+        }
+
+        .chip {
+            background: #fff;
+            border-color: #d7e5da;
+            box-shadow: 0 8px 20px #14532d14
+        }
+
+        .chip i {
+            color: #14532d
+        }
+
+        .hero .mail {
+            color: #14532d
+        }
+
+        footer .mail {
+            color: #fff
+        }
+
+        .hero .photo {
+            width: min(380px, 85%);
+            max-width: none;
+            height: auto;
+            aspect-ratio: 1;
+            object-fit: cover;
+            object-position: center top;
+            border-radius: 50%;
+            border-width: 6px
+        }
+
+        [data-bs-theme=dark] {
+            --blue: #6fdc94
+        }
+
+        [data-bs-theme=dark] .navbar {
+            background: #0f1a14
+        }
+
+        [data-bs-theme=dark] header.hero {
+            color: #e6f1ea;
+            background: linear-gradient(135deg, #0f1a14, #14291d)
+        }
+
+        [data-bs-theme=dark] .alt {
+            background: #132019
+        }
+
+        [data-bs-theme=dark] .box,
+        [data-bs-theme=dark] .card,
+        [data-bs-theme=dark] .chip {
+            background: #182a20;
+            border-color: #2c4636
+        }
+
+        [data-bs-theme=dark] :is(.hero h1, .name, .hero .mail, .chip i, .pill) {
+            color: #6fdc94
+        }
+
+        [data-bs-theme=dark] .name small {
+            color: #b5cbbd
+        }
+
+        [data-bs-theme=dark] .pill {
+            background: #182a20;
+            border-color: #6fdc94
+        }
+
+        [data-bs-theme=dark] :is(.btn-gold, .btn-blue, .badge) {
+            background: #6fdc94 !important;
+            color: #0f1a14
+        }
+
+        [data-bs-theme=dark] footer {
+            background: #0b2417
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md sticky-top">
+        <div class="container"><a class="navbar-brand" href="#"><img src="logo.png" height="44" alt=""> GAUR
+                BUILDERS</a>
+            <button id="theme" type="button"
+                class="btn btn-outline-success btn-sm rounded-circle ms-auto me-2 order-md-last ms-md-3 me-md-0"
+                aria-label="Switch light or dark mode"><i class="bi bi-moon-stars-fill"></i></button><button
+                class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#m" aria-label="Menu"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="m">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#founder">Founder</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <p class="pill"><i class="bi bi-patch-check-fill"></i> Building since 2019</p>
+                    <h1>We build homes and apartments</h1>
+                    <p class="fs-5 mb-4">Architecture, planning, interior design and construction under one roof.</p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start"><a
+                            class="btn btn-gold btn-lg" href="tel:+919814939989"><i class="bi bi-telephone-fill"></i>
+                            Call 98149-39989</a><a class="btn btn-outline-success btn-lg" href="#projects"><i
+                                class="bi bi-images"></i> See our work</a></div>
+                    <p class="mt-3 mb-0"><a class="mail text-decoration-underline"
+                            href="mailto:Asufiyan75087@gmail.com"><i class="bi bi-envelope-fill"></i>
+                            Asufiyan75087@gmail.com</a></p>
+                    <div class="row g-3 mt-4">
+                        <div class="col-4">
+                            <div class="chip"><i class="bi bi-house-door"></i><span>Homes</span></div>
+                        </div>
+                        <div class="col-4">
+                            <div class="chip"><i class="bi bi-buildings"></i><span>Apartments</span></div>
+                        </div>
+                        <div class="col-4">
+                            <div class="chip"><i class="bi bi-lamp"></i><span>Interiors</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center"><img class="photo" src="sufiyan.jpg"
+                        alt="Mr. Sufiyan Gaur, Gaur Builders">
+                    <p class="name">Mr. Sufiyan Gaur<small>Civil Engineer</small></p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section id="services">
+        <div class="container">
+            <h2 class="mb-4">What we do</h2>
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card h-100 lift text-center p-4"><i class="bi bi-rulers ico" aria-hidden="true"></i>
+                        <h3 class="h5 mt-3">Architecture</h3>
+                        <p class="m-0">Building design and drawings for homes and commercial spaces.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card h-100 lift text-center p-4"><i class="bi bi-clipboard-check ico"
+                            aria-hidden="true"></i>
+                        <h3 class="h5 mt-3">Planning</h3>
+                        <p class="m-0">Layout, cost and stage-wise work planning before construction starts.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card h-100 lift text-center p-4"><i class="bi bi-lamp ico" aria-hidden="true"></i>
+                        <h3 class="h5 mt-3">Interior design</h3>
+                        <p class="m-0">False ceiling, furniture, kitchen cabinets and finishing.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card h-100 lift text-center p-4"><i class="bi bi-building ico" aria-hidden="true"></i>
+                        <h3 class="h5 mt-3">Construction</h3>
+                        <p class="m-0">Civil work, RCC structure, plumbing, electrical, tiling and paint.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="founder" class="alt">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h2>Mr. Sufiyan Gaur</h2>
+                    <p>Civil engineer leading Gaur Builders.</p>
+                    <h3 class="h5 mt-4">Qualifications</h3>
+                    <ul>
+                        <li>B.Tech in Civil Engineering, Lovely Professional University</li>
+                        <li>Diploma in Civil Engineering, Lovely Professional University</li>
+                    </ul>
+                    <h3 class="h5 mt-4">Experience</h3>
+                    <ul>
+                        <li>Civil Engineer, Shantiniketan Buildcon Pvt. Ltd., 2017 to 2018</li>
+                        <li>Gaur Builders, 2019 to present</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <h2>How a project runs</h2>
+                    <ol class="list-group list-group-numbered">
+                        <li class="list-group-item">Booking and work order</li>
+                        <li class="list-group-item">Foundation and plinth</li>
+                        <li class="list-group-item">RCC structure, floor by floor</li>
+                        <li class="list-group-item">Plumbing and electrical</li>
+                        <li class="list-group-item">Finishing</li>
+                        <li class="list-group-item">Final handover</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <div class="container">
+            <h2>Our projects</h2>
+            <p>Where we have worked:</p>
+            <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge fs-6" style="background:var(--blue)">Jazzy
+                    Properties</span><span class="badge fs-6" style="background:var(--blue)">Green Valley</span><span
+                    class="badge fs-6" style="background:var(--blue)">Law Gate</span><span class="badge fs-6"
+                    style="background:var(--blue)">Phillaur</span><span class="badge fs-6"
+                    style="background:var(--blue)">Eldeco</span></div>
+            <h3 class="h4 mt-4 mb-3"><i class="bi bi-buildings" aria-hidden="true"></i> Buildings</h3>
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q1.jpg" target="_blank"><img
+                                class="shot" src="q1.jpg" alt="Commercial block, Eldeco" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Commercial block, Eldeco</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q2.jpg" target="_blank"><img
+                                class="shot" src="q2.jpg" alt="Modern residence" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Modern residence</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q3.jpg" target="_blank"><img
+                                class="shot" src="q3.jpg" alt="Classical elevation plaster work" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Classical elevation plaster work</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p16.jpg" target="_blank"><img
+                                class="shot" src="p16.jpg" alt="Three-storey building with arched balconies"
+                                loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Three-storey building with arched balconies
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p3.jpg" target="_blank"><img
+                                class="shot" src="p3.jpg" alt="House with brick facade" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">House with brick facade</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p6.jpg" target="_blank"><img
+                                class="shot" src="p6.jpg" alt="White two-storey house" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">White two-storey house</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p17.jpg" target="_blank"><img
+                                class="shot" src="p17.jpg" alt="Three-floor residence" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Three-floor residence</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p18.jpg" target="_blank"><img
+                                class="shot" src="p18.jpg" alt="Residence with balconies" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Residence with balconies</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <h3 class="h4 mt-4 mb-3"><i class="bi bi-house-heart" aria-hidden="true"></i> Interiors</h3>
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="r1.jpg" target="_blank"><img
+                                class="shot" src="r1.jpg" alt="Polished wooden doors" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Polished wooden doors</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p12.jpg" target="_blank"><img
+                                class="shot" src="p12.jpg" alt="Bedroom with false ceiling" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Bedroom with false ceiling</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p13.jpg" target="_blank"><img
+                                class="shot" src="p13.jpg" alt="Living area" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Living area</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p14.jpg" target="_blank"><img
+                                class="shot" src="p14.jpg" alt="Study counter and chairs" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Study counter and chairs</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p15.jpg" target="_blank"><img
+                                class="shot" src="p15.jpg" alt="Bathroom fitting" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Bathroom fitting</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <h3 class="h4 mt-4 mb-3"><i class="bi bi-cone-striped" aria-hidden="true"></i> Work in progress</h3>
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="r2.jpg" target="_blank"><img
+                                class="shot" src="r2.jpg" alt="Arched elevation work" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Arched elevation work</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q4.jpg" target="_blank"><img
+                                class="shot" src="q4.jpg" alt="Single-storey house brickwork" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Single-storey house brickwork</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q5.jpg" target="_blank"><img
+                                class="shot" src="q5.jpg" alt="Elevation and balconies" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Elevation and balconies</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q6.jpg" target="_blank"><img
+                                class="shot" src="q6.jpg" alt="Foundation work" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Foundation work</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q7.jpg" target="_blank"><img
+                                class="shot" src="q7.jpg" alt="Column footing" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Column footing</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q8.jpg" target="_blank"><img
+                                class="shot" src="q8.jpg" alt="Plinth brickwork" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Plinth brickwork</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q9.jpg" target="_blank"><img
+                                class="shot" src="q9.jpg" alt="Underground concrete tank" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Underground concrete tank</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="q10.jpg" target="_blank"><img
+                                class="shot" src="q10.jpg" alt="Interior woodwork" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Interior woodwork</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p11.jpg" target="_blank"><img
+                                class="shot" src="p11.jpg" alt="Front elevation work" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Front elevation work</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p7.jpg" target="_blank"><img
+                                class="shot" src="p7.jpg" alt="Foundation brickwork" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Foundation brickwork</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p8.jpg" target="_blank"><img
+                                class="shot" src="p8.jpg" alt="Plinth level" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Plinth level</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p9.jpg" target="_blank"><img
+                                class="shot" src="p9.jpg" alt="Column steel work" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Column steel work</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="p10.jpg" target="_blank"><img
+                                class="shot" src="p10.jpg" alt="Brick masonry" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">Brick masonry</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <h3 class="h4 mt-4 mb-3"><i class="bi bi-pencil-square" aria-hidden="true"></i> Design concepts</h3>
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="d1.jpg" target="_blank"><img
+                                class="shot" src="d1.jpg" alt="3D design: classical house" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">3D design: classical house</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="d2.jpg" target="_blank"><img
+                                class="shot" src="d2.jpg" alt="3D design: Simar Tower" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">3D design: Simar Tower</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="d3.jpg" target="_blank"><img
+                                class="shot" src="d3.jpg" alt="3D design: single-storey building" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">3D design: single-storey building</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                    <figure class="card h-100 lift overflow-hidden m-0"><a href="d4.jpg" target="_blank"><img
+                                class="shot" src="d4.jpg" alt="3D floor plan" loading="lazy"></a>
+                        <figcaption class="card-body py-2 fw-semibold">3D floor plan</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <h3 class="h4 mt-4 mb-3"><i class="bi bi-play-circle" aria-hidden="true"></i> Site videos</h3>
+            <div class="row g-3">
+                <div class="col-md-6"><video class="w-100 rounded" style="max-height:520px;background:#000" controls
+                        playsinline preload="none" poster="poster3.jpg">
+                        <source src="video3.mp4" type="video/mp4">
+                    </video>
+                    <p class="small mt-1">Finished furnished studio room tour</p>
+                </div>
+                <div class="col-md-6"><video class="w-100 rounded" style="max-height:520px;background:#000" controls
+                        playsinline preload="none" poster="poster1.jpg">
+                        <source src="video1.mp4" type="video/mp4">
+                    </video>
+                    <p class="small mt-1">Column shuttering at site</p>
+                </div>
+                <div class="col-md-6"><video class="w-100 rounded" style="max-height:520px;background:#000" controls
+                        playsinline preload="none" poster="poster2.jpg">
+                        <source src="video2.mp4" type="video/mp4">
+                    </video>
+                    <p class="small mt-1">Foundation and plinth beam work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="alt">
+        <div class="container">
+            <h2 class="mb-4">Contact us</h2>
+            <div class="box">
+                <p><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> <b>Address:</b> Plot No. 21, University View
+                    Estate, Maheru, Phagwara, Distt. Kapurthala</p>
+                <p><i class="bi bi-telephone-fill" aria-hidden="true"></i> <b>Phone:</b> <a
+                        href="tel:+919814939989">98149-39989</a></p>
+                <p><i class="bi bi-envelope-fill" aria-hidden="true"></i> <b>Email:</b> <a
+                        href="mailto:Asufiyan75087@gmail.com">Asufiyan75087@gmail.com</a></p>
+                <a class="btn btn-blue" href="https://wa.me/919814939989"><i class="bi bi-whatsapp"
+                        aria-hidden="true"></i> Ask for a quotation</a>
+            </div>
+        </div>
+    </section>
+    <a class="wa" href="https://wa.me/919814939989" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    <footer class="text-center py-4">
+        <p class="mb-2"><a class="mail text-decoration-underline" href="mailto:Asufiyan75087@gmail.com"><i
+                    class="bi bi-envelope-fill"></i> Asufiyan75087@gmail.com</a></p>© Gaur Builders, Phagwara
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>document.querySelectorAll("#m .nav-link").forEach(a => a.addEventListener("click", () => bootstrap.Collapse.getOrCreateInstance("#m", { toggle: false }).hide()))</script>
+    <script>(function () { var r = document.documentElement, b = document.getElementById("theme"); function show() { b.firstElementChild.className = "bi bi-" + (r.getAttribute("data-bs-theme") === "dark" ? "sun-fill" : "moon-stars-fill") } b.onclick = function () { var t = r.getAttribute("data-bs-theme") === "dark" ? "light" : "dark"; r.setAttribute("data-bs-theme", t); try { localStorage.setItem("theme", t) } catch (e) { } show() }; show() })()</script>
+</body>
+
+</html>
